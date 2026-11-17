@@ -27,11 +27,9 @@ level_v2:
     internal-label: Beginner
 source-git-commit: 33435b2ff6c7ff5c936f9256889d1f85f977adfe
 workflow-type: tm+mt
-source-wordcount: 2301
+source-wordcount: '2314'
 ht-degree: 39%
-
 ---
-
 # Crie Forms envolvente usando componentes principais e Forms adaptável headless no AEM 6.5 Forms {#build-engaging-forms-using-core-components-and-headless}
 
 <!-- This article and many others in this entire repo are completely missing the image ALT tags (descriptions) for each added image asset. That is impacting the CQI score for Experience Manager in a negative way. Be sure you take the time to add the required missing image ALT tags.  -->
@@ -516,7 +514,7 @@ Atualize a variação de componentes no projeto headless. Para alterar a variant
 
 
    Essa alteração ocorre para usuários finais sem nenhuma alteração na definição de formulário no AEM Forms Server e é específica para o headless
-canal em consideração. Por exemplo, um canal da Web neste laboratório.
+   canal em consideração. Por exemplo, um canal da Web neste laboratório.
 
    ![](/help/assets/aem65-lab-mui-style-update.png)
 
