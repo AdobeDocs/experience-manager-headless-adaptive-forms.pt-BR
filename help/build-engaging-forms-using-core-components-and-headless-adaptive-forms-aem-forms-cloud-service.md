@@ -17,11 +17,9 @@ topic_v2:
     internal-label: Security
 source-git-commit: 33435b2ff6c7ff5c936f9256889d1f85f977adfe
 workflow-type: tm+mt
-source-wordcount: 2589
+source-wordcount: '2629'
 ht-degree: 52%
-
 ---
-
 # Crie um Forms envolvente usando os Componentes principais e o Forms adaptável headless no AEM Forms as a Cloud Service {#build-engaging-forms-using-core-components-and-headless}
 
 <!-- This article is completely missing the image ALT tags (descriptions) for each added image asset. That is impacting the CQI score for Experience Manager in a negative way. Be sure you add the required missing image ALT tags.  -->
@@ -119,7 +117,7 @@ Nesta lição, você atuará como um usuário empresarial e criará um adaptive 
 
    1. Clique em **Criar**. Especifique um nome e um título no formulário. Por exemplo, **registro**. Clique em **Criar**.
 
-   1. O editor de formulário adaptável é aberto. Ignore pop-ups ou caixas de diálogo para preferências ou informações. Clique no navegador de componentes no painel à esquerda e adicione os componentes **Cabeçalho** e **Rodapé** respectivamente à parte superior e inferior do formulário em branco.
+   1. O editor de formulário adaptável é aberto. Ignore quaisquer pop-ups ou caixas de diálogo de preferências ou informações. Clique no navegador de componentes no painel à esquerda e adicione os componentes **Cabeçalho** e **Rodapé** respectivamente à parte superior e inferior do formulário em branco.
       ![](/help/assets/screenshot2028121929.png)
 
    1. Arraste e solte componentes do navegador Componentes para criar um formulário, semelhante ao seguinte:
@@ -130,7 +128,7 @@ Nesta lição, você atuará como um usuário empresarial e criará um adaptive 
 
    1. Clique no componente **Número de telefone** para que o menu pop-up seja exibido. Clique no **ícone de ferramenta** no menu para configurar o campo.
 
-   1. Abra a **guia Validações**, marque o campo **Obrigatório** e clique em **Concluído**. A mensagem de sucesso é exibida.
+   1. Abra a **guia de validações**, marque o campo **Obrigatório** e clique em **Concluído**. A mensagem de sucesso é exibida.
       ![](/help/assets/screenshot2028123529.png){width="50%"}
 
       ![](/help/assets/screenshot2028123629.png){width="50%"}
@@ -168,7 +166,7 @@ Nesta lição, você atuará como um usuário empresarial e criará um adaptive 
       A URL publicada do formulário seria semelhante a `https://publish-p105303-e986623.adobeaemcloud.com/content/forms/af/registration.html`.
 
    1. Para exibir o formulário publicado, substitua a ID do programa (pXXXXXX) e a ID do ambiente (eXXXXXX) no URL acima pelas IDs do
-ambiente.
+      ambiente.
 
 ## Lição 3
 
@@ -505,7 +503,7 @@ Para renderizar o formulário hospedado no ambiente de publicação do Cloud Ser
    ![](/help/assets/screenshot2028127129.png)
 
    O comando inicia um servidor de desenvolvimento local e renderiza a definição do formulário buscado no AEM de forma headless usando o Google
-Biblioteca de front-end da interface do usuário do Material.
+   Biblioteca de front-end da interface do usuário do Material.
 
    >[!NOTE]
    >
@@ -561,7 +559,7 @@ Atualize a variação de componentes no projeto headless. Para alterar a variant
 
 
    Essa alteração ocorre para usuários finais sem nenhuma alteração na definição de formulário no AEM Forms Server e é específica para o headless
-canal em consideração. Por exemplo, um canal da Web neste laboratório.
+   canal em consideração. Por exemplo, um canal da Web neste laboratório.
 
    ![](/help/assets/screenshot2028127529.png){width="50%"}
 
@@ -609,12 +607,12 @@ Agora você sabe como criar formulários adaptáveis e entregá-los em canais co
 
 ## Recursos
 
-* [Introdução aos componentes principais do formulário adaptável](https://experienceleague.adobe.com/pt-br/docs/experience-manager-core-components/using/adaptive-forms/introduction)
+* [Introdução aos componentes principais do formulário adaptável](https://experienceleague.adobe.com/en/docs/experience-manager-core-components/using/adaptive-forms/introduction)
 
-* [Criar um formulário adaptável usando componentes principais](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-core-components/create-an-adaptive-form-on-forms-cs/creating-adaptive-form-core-components)
+* [Criar um formulário adaptável usando componentes principais](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-core-components/create-an-adaptive-form-on-forms-cs/creating-adaptive-form-core-components)
 
 * [Atualizar estilo para AF com base em componentes principais](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-core-components/create-an-adaptive-form-on-forms-cs/using-themes-in-core-components)
 
-* [Formulários adaptáveis headless](https://experienceleague.adobe.com/pt-br/docs/experience-manager-headless-adaptive-forms/using/overview)
+* [Formulários adaptáveis headless](https://experienceleague.adobe.com/en/docs/experience-manager-headless-adaptive-forms/using/overview)
 
-* [Uso de um kit de início Headless React](https://experienceleague.adobe.com/pt-br/docs/experience-manager-headless-adaptive-forms/using/get-started/create-and-publish-a-headless-form)
+* [Uso de um kit de início Headless React](https://experienceleague.adobe.com/en/docs/experience-manager-headless-adaptive-forms/using/get-started/create-and-publish-a-headless-form)

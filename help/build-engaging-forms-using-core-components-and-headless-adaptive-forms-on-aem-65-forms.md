@@ -27,11 +27,9 @@ level_v2:
     internal-label: Beginner
 source-git-commit: 33435b2ff6c7ff5c936f9256889d1f85f977adfe
 workflow-type: tm+mt
-source-wordcount: 2301
+source-wordcount: '2314'
 ht-degree: 39%
-
 ---
-
 # Crie Forms envolvente usando componentes principais e Forms adaptável headless no AEM 6.5 Forms {#build-engaging-forms-using-core-components-and-headless}
 
 <!-- This article and many others in this entire repo are completely missing the image ALT tags (descriptions) for each added image asset. That is impacting the CQI score for Experience Manager in a negative way. Be sure you take the time to add the required missing image ALT tags.  -->
@@ -516,7 +514,7 @@ Atualize a variação de componentes no projeto headless. Para alterar a variant
 
 
    Essa alteração ocorre para usuários finais sem nenhuma alteração na definição de formulário no AEM Forms Server e é específica para o headless
-canal em consideração. Por exemplo, um canal da Web neste laboratório.
+   canal em consideração. Por exemplo, um canal da Web neste laboratório.
 
    ![](/help/assets/aem65-lab-mui-style-update.png)
 
@@ -546,12 +544,12 @@ Agora você sabe como criar formulários adaptáveis e entregá-los em canais co
 
 ## Recursos
 
-* [Introdução dos Componentes principais do formulário adaptável](https://experienceleague.adobe.com/pt-br/docs/experience-manager-core-components/using/adaptive-forms/introduction)
+* [Introdução dos Componentes principais do formulário adaptável](https://experienceleague.adobe.com/en/docs/experience-manager-core-components/using/adaptive-forms/introduction)
 
-* [Criar formulário adaptável usando os Componentes principais](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-core-components/create-an-adaptive-form-on-forms-cs/creating-adaptive-form-core-components)
+* [Criar formulário adaptável usando os Componentes principais](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-core-components/create-an-adaptive-form-on-forms-cs/creating-adaptive-form-core-components)
 
 * [Atualizar estilo para AF com base em componentes principais](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-core-components/create-an-adaptive-form-on-forms-cs/using-themes-in-core-components)
 
-* [Forms adaptável headless](https://experienceleague.adobe.com/pt-br/docs/experience-manager-headless-adaptive-forms/using/overview)
+* [Forms adaptável headless](https://experienceleague.adobe.com/en/docs/experience-manager-headless-adaptive-forms/using/overview)
 
-* [Uso de um kit de início Headless React](https://experienceleague.adobe.com/pt-br/docs/experience-manager-headless-adaptive-forms/using/get-started/create-and-publish-a-headless-form)
+* [Uso de um kit de início Headless React](https://experienceleague.adobe.com/en/docs/experience-manager-headless-adaptive-forms/using/get-started/create-and-publish-a-headless-form)
